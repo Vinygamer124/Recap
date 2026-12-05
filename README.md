@@ -2,6 +2,9 @@
 
 Stages 1–5 of the build: foundation, database, data collection, main app UI, and home-screen widgets. (Stage 6, the extra test pass, was skipped on request.)
 
+## Build on GitHub (no Android Studio needed)
+Push the repo to GitHub: `.github/workflows/android.yml` builds the debug APK and runs the unit tests on every push / pull request (or run it by hand from the Actions tab). Download the APK from the run's **Artifacts**. Compile errors, if any, are in the job log. After the first successful run, commit the `room-schemas` artifact into `app/schemas/`.
+
 ## Open & run
 1. Open this folder in Android Studio (Ladybug or newer). It will generate `gradlew` / `gradle-wrapper.jar` and sync.
 2. If a version in `gradle/libs.versions.toml` is rejected, bump to the newest stable one.
